@@ -11,7 +11,7 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 llm = ChatGoogleGenerativeAI(
     model="gemini-1.5-flash",  # Specify the Gemini model
     temperature=0.7,          # Adjust as needed
-    google_api_key="AIzaSyAM9mWMYafF_fvl88-8wowdaWQ6URZOWzE"
+    google_api_key="actual-api-key"
 )
 
 
